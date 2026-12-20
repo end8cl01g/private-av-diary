@@ -1,0 +1,105 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 1,
+    "identityHash": "1052b54081c7257c075aed75176ee793",
+    "entities": [
+      {
+        "tableName": "diary_entries",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `title` TEXT NOT NULL, `note` TEXT NOT NULL, `createdAt` INTEGER NOT NULL, `updatedAt` INTEGER NOT NULL, `visualPath` TEXT, `visualMimeType` TEXT, `visualOriginalName` TEXT, `visualSha256` TEXT, `visualSizeBytes` INTEGER, `audioPath` TEXT, `audioMimeType` TEXT, `audioOriginalName` TEXT, `audioSha256` TEXT, `audioSizeBytes` INTEGER)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "title",
+            "columnName": "title",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "note",
+            "columnName": "note",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "createdAt",
+            "columnName": "createdAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "updatedAt",
+            "columnName": "updatedAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "visualPath",
+            "columnName": "visualPath",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "visualMimeType",
+            "columnName": "visualMimeType",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "visualOriginalName",
+            "columnName": "visualOriginalName",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "visualSha256",
+            "columnName": "visualSha256",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "visualSizeBytes",
+            "columnName": "visualSizeBytes",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "audioPath",
+            "columnName": "audioPath",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "audioMimeType",
+            "columnName": "audioMimeType",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "audioOriginalName",
+            "columnName": "audioOriginalName",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "audioSha256",
+            "columnName": "audioSha256",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "audioSizeBytes",
+            "columnName": "audioSizeBytes",
+            "affinity": "INTEGER"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        }
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '1052b54081c7257c075aed75176ee793')"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+.gradle/
+build/
+*/build/
+local.properties
+.idea/
+*.iml
+.env
+__pycache__/
+*.pyc
+*.keystore
+*.jks
+app/release/
+private-data/
